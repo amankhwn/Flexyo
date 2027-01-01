@@ -3,7 +3,7 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
-val baseVersion = "1.0"
+val baseVersion = "1.8.5"
 
 android {
     namespace = "com.musheer360.swiftslate"
@@ -13,7 +13,7 @@ android {
         applicationId = "com.flexyo.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = (project.findProperty("versionCode") as String?)?.toIntOrNull() ?: 1
+        versionCode = (project.findProperty("versionCode") as String?)?.toIntOrNull() ?: 17
         versionName = (project.findProperty("versionName") as String?) ?: baseVersion
 
         // Ship exactly the locales that exist in res/, and nothing else.

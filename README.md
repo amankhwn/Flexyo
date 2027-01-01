@@ -4,10 +4,25 @@ Flexyo is an Android AI assistant app (based on SwiftSlate) with a red/black gla
 
 ## Download
 
-- **Latest APK (GitHub Release):** https://github.com/amankhwn/Flexyo/releases/latest
-- Direct release used: https://github.com/amankhwn/Flexyo/releases/tag/v1.8-flexyo
+- **Latest release page:** https://github.com/lordflexx/Flexyo/releases/latest
+- **Direct APK (v1.8.5):** https://github.com/lordflexx/Flexyo/releases/download/v1.8.5-flexyo/Flexyo-v1.8.5-debug.apk
 
-Install the APK on Android (allow install from unknown source / package installer when prompted).
+> Use the APK from the release link above (`Flexyo-v1.8.5-debug.apk`). Old `Flexyo.apk` files labelled version `1.0` (versionCode 1) predate the activation system and will never accept activation codes. Install over the existing app (do not uninstall) so chats, memory and API keys are kept.
+
+## Activation Codes (Paid mode)
+
+- `FX-XXXX-XXXX` — **Device-Locked** code, valid only for the buyer Device ID shown in the activation dialog (or chat `Device ID`).
+- `FXU-XXXXXXXX-XXXXXXXX` — **Universal** code, valid on any phone.
+- Activation input accepts lowercase, spaces/dashes, or even a pasted WhatsApp/Telegram message containing the code.
+- Once inside the app, you can also run `/activate <code>` in chat to unlock.
+- Admin codes are generated offline in the Admin Panel **Codes** tab. The public web panel asks for the Master Secret (`Flexyo-Admin-Secret.txt`) and verifies it against the app's secret fingerprint before allowing generation. Never share the Master Secret or personal `Flexyo-Admin.html` with buyers.
+
+## Floating Bubble Controls
+
+- Drag bubble anywhere on screen (no edge snap; position saved).
+- Long-press bubble for bubble size (`Chhota` / `Normal` / `Bada`) or to close it.
+- Drag chat window by its header; `Size` cycles window size; `App` opens full app.
+- Input box grows with message text (up to 6 lines) and window stays put when keyboard opens.
 
 ## Highlights
 
@@ -27,6 +42,7 @@ Install the APK on Android (allow install from unknown source / package installe
 - `/help` - show command help
 - `/screen` - read/summarize current screen
 - `/image <prompt>` or `/img <prompt>` - generate image
+- `/activate <code>` - unlock Paid mode with activation code
 - `/undo` - undo last exchange
 - `/reset` or `?reset` - clear chat + session memory
 - `?hinglish <text>` - convert text to Hinglish
