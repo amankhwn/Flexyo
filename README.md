@@ -2,6 +2,13 @@
 
 Flexyo is an Android AI assistant app (based on SwiftSlate) with a red/black glass UI, in-app chat, floating bubble, screen tools, image generation, and remote-config/OTA support.
 
+## Download
+
+- **Latest APK (GitHub Release):** https://github.com/amankhwn/Flexyo/releases/latest
+- Direct release used: https://github.com/amankhwn/Flexyo/releases/tag/v1.8-flexyo
+
+Install the APK on Android (allow install from unknown source / package installer when prompted).
+
 ## Highlights
 
 - **In-app AI Chat** with persistent memory (`?reset`, `/undo`, `/help`)
